@@ -2,7 +2,7 @@
 
 ScottDevSkills is a Codex plugin for serious development work: audits,
 interface walkthroughs, pipeline runs, prompt quality checks, context control,
-and optional gate templates.
+and optional gate templates. [A Fork Commons project](https://forkcommons.org/workshop.html#current-tools).
 
 Version: **v0.1b**
 
